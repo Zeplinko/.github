@@ -18,4 +18,5 @@ Each project's license is in its repository.
 
 - **Contribute.** Every repository follows the same [contributing guide](https://github.com/Zeplinko/.github/blob/HEAD/CONTRIBUTING.md). Pick an open issue, or open one to talk a change through first.
 - **Report a vulnerability.** Use **Security › Report a vulnerability** in the affected repository, so the report stays private. Please don't open a public issue. The [security policy](https://github.com/Zeplinko/.github/blob/HEAD/SECURITY.md) explains what happens next.
+- **Be welcoming.** Everyone in Zeplinko spaces follows the [Code of Conduct](https://github.com/Zeplinko/.github/blob/HEAD/CODE_OF_CONDUCT.md). Report concerns to conduct@zeplinko.org.
 - **Propose a project.** Have a project that needs a long-term home? [Open a proposal](https://github.com/Zeplinko/zeplinko-site/issues/new?template=project-proposal.yml).
