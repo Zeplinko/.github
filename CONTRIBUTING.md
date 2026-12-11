@@ -27,7 +27,7 @@ Each repository states its license in its `LICENSE` file. By contributing, you a
 
 ## Code of Conduct
 
-Everyone who takes part in a Zeplinko space follows the Zeplinko Code of Conduct, which adopts the [Contributor Covenant, version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/).
+Everyone who takes part in a Zeplinko space follows the [Zeplinko Code of Conduct](CODE_OF_CONDUCT.md), which adopts the [Contributor Covenant, version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/). Report concerns to **conduct@zeplinko.org**.
 
 ## Proposing a new project
 
