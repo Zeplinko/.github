@@ -7,7 +7,7 @@ Zeplinko treats security reports as its highest priority. This policy covers eve
 Please don't open a public issue, pull request or discussion about a vulnerability.
 
 1. Open the affected project's repository on GitHub.
-2. Go to **Security › Report a vulnerability** and fill in the form. This uses GitHub's private vulnerability reporting, so only the project's maintainers can see it.
+2. Go to **Security › Report a vulnerability** and fill in the form. This uses GitHub's private vulnerability reporting, so only the project's maintainers and the Zeplinko stewards can see it.
 
 If you can't use GitHub, or the repository shows no **Report a vulnerability** button, email **security@zeplinko.org** instead.
 
